@@ -1,0 +1,19 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Local editor / Claude Code settings
+.claude/
+
+# Generated outputs — keep only the trained checkpoints (output/sidenet_ckpt/*.pth)
+output/*
+!output/sidenet_ckpt
+output/sidenet_ckpt/*
+!output/sidenet_ckpt/*.pth
